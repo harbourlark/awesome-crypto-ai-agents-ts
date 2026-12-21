@@ -21,16 +21,16 @@ The list favours projects that are maintained, documented and usable from Node.j
 
 Typed REST and WebSocket clients maintained by [Siebly](https://siebly.io/). Product overview at [siebly.com](https://siebly.com/), reference documentation at [docs.siebly.com](https://docs.siebly.com/).
 
-- [sieblyio/binance](https://github.com/sieblyio/binance) - Binance spot, margin, USD-M and COIN-M futures, portfolio margin and WebSockets.
-- [sieblyio/bybit-api](https://github.com/sieblyio/bybit-api) - Bybit V5 REST, WebSocket streams and WebSocket API.
-- [sieblyio/okx-api](https://github.com/sieblyio/okx-api) - OKX V5 REST and WebSockets, including demo trading.
-- [sieblyio/bitget-api](https://github.com/sieblyio/bitget-api) - Bitget spot, futures and unified account APIs.
-- [sieblyio/gateio-api](https://github.com/sieblyio/gateio-api) - Gate.io (Gate.com) APIv4 REST and WebSockets.
-- [sieblyio/kucoin-api](https://github.com/sieblyio/kucoin-api) - KuCoin spot, futures and unified trading account APIs.
-- [sieblyio/coinbase-api](https://github.com/sieblyio/coinbase-api) - Coinbase Advanced Trade, Exchange, International and App APIs.
-- [sieblyio/kraken-api](https://github.com/sieblyio/kraken-api) - Kraken spot and futures REST and WebSockets.
-- [sieblyio/htx-api](https://github.com/sieblyio/htx-api) - HTX (formerly Huobi) spot and futures APIs.
-- [sieblyio/hyperliquid-api](https://github.com/sieblyio/hyperliquid-api) - Hyperliquid info, exchange and WebSocket APIs.
+- [sieblyio/hyperliquid-api](https://github.com/sieblyio/hyperliquid-api) (`@siebly/hyperliquid-api`, [docs](https://docs.siebly.com/hyperliquid/)) - Hyperliquid info, exchange and WebSocket APIs.
+- [sieblyio/binance](https://github.com/sieblyio/binance) (`binance`, [docs](https://docs.siebly.com/binance/)) - Binance spot, margin, USD-M and COIN-M futures, portfolio margin and WebSockets.
+- [sieblyio/bybit-api](https://github.com/sieblyio/bybit-api) (`bybit-api`, [docs](https://docs.siebly.com/bybit/)) - Bybit V5 REST, WebSocket streams and WebSocket API.
+- [sieblyio/okx-api](https://github.com/sieblyio/okx-api) (`okx-api`, [docs](https://docs.siebly.com/okx/)) - OKX V5 REST and WebSockets, including demo trading.
+- [sieblyio/bitget-api](https://github.com/sieblyio/bitget-api) (`bitget-api`, [docs](https://docs.siebly.com/bitget/)) - Bitget spot, futures and unified account APIs.
+- [sieblyio/gateio-api](https://github.com/sieblyio/gateio-api) (`gateio-api`, [docs](https://docs.siebly.com/gateio/)) - Gate.io (Gate.com) APIv4 REST and WebSockets.
+- [sieblyio/kucoin-api](https://github.com/sieblyio/kucoin-api) (`kucoin-api`, [docs](https://docs.siebly.com/kucoin/)) - KuCoin spot, futures and unified trading account APIs.
+- [sieblyio/coinbase-api](https://github.com/sieblyio/coinbase-api) (`coinbase-api`, [docs](https://docs.siebly.com/coinbase/)) - Coinbase Advanced Trade, Exchange, International and App APIs.
+- [sieblyio/kraken-api](https://github.com/sieblyio/kraken-api) (`@siebly/kraken-api`, [docs](https://docs.siebly.com/kraken/)) - Kraken spot and futures REST and WebSockets.
+- [sieblyio/htx-api](https://github.com/sieblyio/htx-api) (`@siebly/htx-api`, [docs](https://docs.siebly.com/htx/)) - HTX (formerly Huobi) spot and futures APIs.
 
 ### Exchange and community SDKs
 
@@ -43,8 +43,8 @@ Typed REST and WebSocket clients maintained by [Siebly](https://siebly.io/). Pro
 
 Model Context Protocol servers let assistants such as Claude Desktop, Claude Code and Cursor call exchange APIs as tools. Build your own with the [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk).
 
-- [harbourlark/crypto-exchange-mcp-server](https://github.com/harbourlark/crypto-exchange-mcp-server) - Read-only market data across 10 exchanges: quotes, L2 order books, candles, funding and open interest, plus a dry-run order preview behind a risk gate.
-- [harbourlark/hyperliquid-api-mcp](https://github.com/harbourlark/hyperliquid-api-mcp) - Read-only Hyperliquid market data, L2 books, funding, candles and public account state.
+- [harbourlark/hyperliquid-api-mcp](https://github.com/harbourlark/hyperliquid-api-mcp) ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.harbourlark%2Fhyperliquid-api-mcp/versions/latest), [npm](https://www.npmjs.com/package/hyperliquid-api-mcp)) - Read-only Hyperliquid market data, L2 books, funding, candles and public account state.
+- [harbourlark/crypto-exchange-mcp-server](https://github.com/harbourlark/crypto-exchange-mcp-server) ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.harbourlark%2Fcrypto-exchange-mcp-server/versions/latest), [npm](https://www.npmjs.com/package/crypto-exchange-mcp-server)) - Read-only market data across 10 exchanges: quotes, L2 order books, candles, funding and open interest, plus a dry-run order preview behind a risk gate.
 - [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) - OKX's MCP server and CLI for spot, swap, futures, options and grid bots.
 - [bybit-exchange/trading-mcp](https://github.com/bybit-exchange/trading-mcp) - Bybit's MCP server for the V5 API.
 - [nirholas/Binance-MCP](https://github.com/nirholas/Binance-MCP) - Community MCP server for the Binance API.
@@ -97,9 +97,13 @@ Frameworks these adapters plug into: [vercel/ai](https://github.com/vercel/ai), 
 - [harbourlark/crypto-ws-stream](https://github.com/harbourlark/crypto-ws-stream) - WebSocket ticker and best bid/offer streams across 10 exchanges.
 - [harbourlark/hyperliquid-ws-stream](https://github.com/harbourlark/hyperliquid-ws-stream) - Hyperliquid WebSocket order books, trades and funding contexts.
 - [harbourlark/crypto-ink-tui](https://github.com/harbourlark/crypto-ink-tui) - React Ink terminal dashboard for prices, spreads and latency.
+- [harbourlark/hyperliquid-cli](https://github.com/harbourlark/hyperliquid-cli) - Hyperliquid terminal CLI for market data, L2 books, funding, open interest and public account state.
+- [harbourlark/hyperliquid-viem-kit](https://github.com/harbourlark/hyperliquid-viem-kit) - Hyperliquid + viem TypeScript kit for EIP-712 signing, market data and account state.
 - [harbourlark/hyperliquid-historical-data](https://github.com/harbourlark/hyperliquid-historical-data) - Hyperliquid candle, funding and fill history downloads.
 
 ## Risk Controls and Testnets
+
+When connecting any agent or webhook server to live exchange API keys, always enforce strict IP whitelists on the exchange and grant each key only the minimum permissions needed (read-only for market/account monitoring; trade-only without withdrawals for execution).
 
 - [harbourlark/hyperliquid-paper-trading](https://github.com/harbourlark/hyperliquid-paper-trading) - Paper trading engine and testnet execution CLI for Hyperliquid perpetuals with L2 book fills.
 - [harbourlark/tradingview-crypto-webhook](https://github.com/harbourlark/tradingview-crypto-webhook) - Self-hosted webhook server that routes TradingView alerts to 10 exchanges.
