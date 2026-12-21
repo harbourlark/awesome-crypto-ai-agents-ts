@@ -22,13 +22,13 @@ The list favours projects that are maintained, documented and usable from Node.j
 Typed REST and WebSocket clients maintained by [Siebly](https://siebly.io/). Product overview at [siebly.com](https://siebly.com/), reference documentation at [docs.siebly.com](https://docs.siebly.com/).
 
 - [sieblyio/hyperliquid-api](https://github.com/sieblyio/hyperliquid-api) (`@siebly/hyperliquid-api`, [docs](https://docs.siebly.com/hyperliquid/)) - Hyperliquid info, exchange and WebSocket APIs.
-- [sieblyio/binance](https://github.com/sieblyio/binance) (`binance`, [docs](https://docs.siebly.com/binance/)) - Binance spot, margin, USD-M and COIN-M futures, portfolio margin and WebSockets.
-- [sieblyio/bybit-api](https://github.com/sieblyio/bybit-api) (`bybit-api`, [docs](https://docs.siebly.com/bybit/)) - Bybit V5 REST, WebSocket streams and WebSocket API.
-- [sieblyio/okx-api](https://github.com/sieblyio/okx-api) (`okx-api`, [docs](https://docs.siebly.com/okx/)) - OKX V5 REST and WebSockets, including demo trading.
-- [sieblyio/bitget-api](https://github.com/sieblyio/bitget-api) (`bitget-api`, [docs](https://docs.siebly.com/bitget/)) - Bitget spot, futures and unified account APIs.
-- [sieblyio/gateio-api](https://github.com/sieblyio/gateio-api) (`gateio-api`, [docs](https://docs.siebly.com/gateio/)) - Gate.io (Gate.com) APIv4 REST and WebSockets.
-- [sieblyio/kucoin-api](https://github.com/sieblyio/kucoin-api) (`kucoin-api`, [docs](https://docs.siebly.com/kucoin/)) - KuCoin spot, futures and unified trading account APIs.
-- [sieblyio/coinbase-api](https://github.com/sieblyio/coinbase-api) (`coinbase-api`, [docs](https://docs.siebly.com/coinbase/)) - Coinbase Advanced Trade, Exchange, International and App APIs.
+- [tiagosiebler/binance](https://github.com/tiagosiebler/binance) (`binance`, [docs](https://docs.siebly.com/binance/)) - Binance spot, margin, USD-M and COIN-M futures, portfolio margin and WebSockets.
+- [tiagosiebler/bybit-api](https://github.com/tiagosiebler/bybit-api) (`bybit-api`, [docs](https://docs.siebly.com/bybit/)) - Bybit V5 REST, WebSocket streams and WebSocket API.
+- [tiagosiebler/okx-api](https://github.com/tiagosiebler/okx-api) (`okx-api`, [docs](https://docs.siebly.com/okx/)) - OKX V5 REST and WebSockets, including demo trading.
+- [tiagosiebler/bitget-api](https://github.com/tiagosiebler/bitget-api) (`bitget-api`, [docs](https://docs.siebly.com/bitget/)) - Bitget spot, futures and unified account APIs.
+- [tiagosiebler/gateio-api](https://github.com/tiagosiebler/gateio-api) (`gateio-api`, [docs](https://docs.siebly.com/gateio/)) - Gate.io (Gate.com) APIv4 REST and WebSockets.
+- [tiagosiebler/kucoin-api](https://github.com/tiagosiebler/kucoin-api) (`kucoin-api`, [docs](https://docs.siebly.com/kucoin/)) - KuCoin spot, futures and unified trading account APIs.
+- [tiagosiebler/coinbase-api](https://github.com/tiagosiebler/coinbase-api) (`coinbase-api`, [docs](https://docs.siebly.com/coinbase/)) - Coinbase Advanced Trade, Exchange, International and App APIs.
 - [sieblyio/kraken-api](https://github.com/sieblyio/kraken-api) (`@siebly/kraken-api`, [docs](https://docs.siebly.com/kraken/)) - Kraken spot and futures REST and WebSockets.
 - [sieblyio/htx-api](https://github.com/sieblyio/htx-api) (`@siebly/htx-api`, [docs](https://docs.siebly.com/htx/)) - HTX (formerly Huobi) spot and futures APIs.
 
