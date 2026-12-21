@@ -16,7 +16,13 @@ jobs:
         run: |
           fail=0
           for url in $(grep -ohE 'https://[^ )>]+' README.md CONTRIBUTING.md | sort -u); do
-            code=$(curl -sL -o /dev/null -w '%{http_code}' -A 'Mozilla/5.0 link-check' --max-time 20 "$url")
+            target="$url"
+            case "$url" in
+              https://www.npmjs.com/package/*)
+                target="https://registry.npmjs.org/${url#https://www.npmjs.com/package/}"
+                ;;
+            esac
+            code=$(curl -sL -o /dev/null -w '%{http_code}' -A 'Mozilla/5.0 link-check' --max-time 20 "$target")
             if [ "$code" != "200" ]; then echo "$code $url"; fail=1; fi
           done
           exit $fail
