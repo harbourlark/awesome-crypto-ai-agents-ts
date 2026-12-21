@@ -1,0 +1,25 @@
+name: Links
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check that every link returns HTTP 200
+        run: |
+          fail=0
+          for url in $(grep -ohE 'https://[^ )>]+' README.md CONTRIBUTING.md | sort -u); do
+            code=$(curl -sL -o /dev/null -w '%{http_code}' -A 'Mozilla/5.0 link-check' --max-time 20 "$url")
+            if [ "$code" != "200" ]; then echo "$code $url"; fail=1; fi
+          done
+          exit $fail
+      - name: Check for em and en dashes
+        run: |
+          if grep -nP '[\x{2013}\x{2014}]' README.md CONTRIBUTING.md; then exit 1; fi
