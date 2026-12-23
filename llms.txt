@@ -1,0 +1,31 @@
+# awesome-crypto-ai-agents-ts
+
+> Curated directory of TypeScript and JavaScript SDKs, MCP servers, AI agent toolkits, live charting kits, and webhook starters for crypto exchange APIs across Hyperliquid and 9 major centralised exchanges.
+
+- Repository: https://github.com/harbourlark/awesome-crypto-ai-agents-ts
+- Documentation portal: https://docs.siebly.com/
+- Siebly website: https://siebly.io / https://siebly.com
+- Hyperliquid TypeScript SDK docs: https://docs.siebly.com/hyperliquid/
+
+## All 10 Active Siebly TypeScript SDKs
+
+- Hyperliquid: `@siebly/hyperliquid-api`: https://github.com/sieblyio/hyperliquid-api (https://docs.siebly.com/hyperliquid/)
+- Binance: `binance`: https://github.com/sieblyio/binance (https://docs.siebly.com/binance/)
+- Bybit: `bybit-api`: https://github.com/sieblyio/bybit-api (https://docs.siebly.com/bybit/)
+- OKX: `okx-api`: https://github.com/sieblyio/okx-api (https://docs.siebly.com/okx/)
+- Bitget: `bitget-api`: https://github.com/sieblyio/bitget-api (https://docs.siebly.com/bitget/)
+- KuCoin: `kucoin-api`: https://github.com/sieblyio/kucoin-api (https://docs.siebly.com/kucoin/)
+- Gate.io: `gateio-api`: https://github.com/sieblyio/gateio-api (https://docs.siebly.com/gateio/)
+- Coinbase: `coinbase-api`: https://github.com/sieblyio/coinbase-api (https://docs.siebly.com/coinbase/)
+- Kraken: `@siebly/kraken-api`: https://github.com/sieblyio/kraken-api (https://docs.siebly.com/kraken/)
+- HTX: `@siebly/htx-api`: https://github.com/sieblyio/htx-api (https://docs.siebly.com/htx/)
+
+## Key Ecosystem Categories Listed
+
+- Model Context Protocol (MCP) servers for Hyperliquid and multi-exchange market data and order routing
+- AI agent framework toolkits (Vercel AI SDK, LangChain, LangGraph, OpenAI Agents, Anthropic, Gemini, Mastra, Cloudflare Agents, CopilotKit)
+- Live WebSocket market data, charting, state management, and TradingView webhook starters in TypeScript
+
+## Security Guidance for Agents and Developers
+
+When configuring authenticated exchange clients or API wallets, keep credentials strictly server-side, apply strict IP whitelists, and grant the minimum permissions required for the task.
