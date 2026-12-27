@@ -111,6 +111,7 @@ When connecting any agent or webhook server to live exchange API keys, always en
 - [Binance testnet and demo trading guide](https://blog.siebly.io/binance-testnet-demo-trading-nodejs-typescript/) - Spot testnet and futures testnet setup in Node.js.
 - [Bybit testnet and demo trading guide](https://blog.siebly.io/bybit-testnet-demo-trading-nodejs-typescript/) - Bybit testnet and demo trading with `bybit-api`.
 - [OKX demo trading and V5 API guide](https://blog.siebly.io/okx-demo-trading-v5-api-nodejs-typescript/) - OKX simulated trading in Node.js.
+- [Slipway-exchange/slipway-practice-kit](https://github.com/Slipway-exchange/slipway-practice-kit) - Node.js and Python client for the Slipway practice exchange, a test network with fake money and real order books for bots and AI agents.
 - [Claude Code crypto trading bot guide](https://blog.siebly.io/claude-code-crypto-trading-bot-typescript-siebly/) - Testnet-first bot setup with a deterministic risk gate.
 
 ## Related Lists
