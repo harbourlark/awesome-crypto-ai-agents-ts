@@ -61,6 +61,7 @@ Model Context Protocol servers let assistants such as Claude Desktop, Claude Cod
 - [bybit-exchange/skills](https://github.com/bybit-exchange/skills) - Bybit skills for spot, derivatives and earn.
 - [coinbase/agentkit](https://github.com/coinbase/agentkit) - Coinbase toolkit that gives agents wallets and onchain actions.
 - [coinbase/agentic-wallet-skills](https://github.com/coinbase/agentic-wallet-skills) - Coinbase skills for agentic wallets.
+- [satohubai/sato-agent](https://github.com/satohubai/sato-agent) - Turns an agent into an onchain agent for token swaps, opt-in Hyperliquid perps and x402 payments within owner-set limits.
 
 ## Agent Framework Tool Adapters
 
